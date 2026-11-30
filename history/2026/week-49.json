@@ -1,0 +1,132 @@
+{
+  "Monday": {
+    "Soep": {
+      "nl": "Wortelsoep",
+      "en": "Carrot soup "
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Kibbeling met huisgemaakte tartaar, veldsla en puree",
+      "en": "Fried cod nuggets with homemade tartar, lettuce and mashed potatoes"
+    },
+    "Suggestie menu ": {
+      "nl": "Thaise rode curry met rijst 🌱",
+      "en": "Thai red curry and rice 🌱"
+    },
+    "Snack": {
+      "nl": "Bitterballen en  frietjes",
+      "en": "Dutch meatballs and fries"
+    },
+    "Broodje van vandaag": {
+      "nl": "Kebab broodje",
+      "en": "Kebab in a bun"
+    }
+  },
+  "Tuesday": {
+    "Soep": {
+      "nl": "Tomatensoep met lettertjes",
+      "en": "Tomato soup with pasta"
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Chinese noedels met rundvlees",
+      "en": "Chinese noodles with beef"
+    },
+    "Suggestie menu ": {
+      "nl": "Paella 🌱",
+      "en": "Paella 🌱"
+    },
+    "Snack": {
+      "nl": "Curryworst en frietjes",
+      "en": "Curry roll and fries"
+    },
+    "Broodje van vandaag": {
+      "nl": "Broodje tonijn 🌿",
+      "en": "Tuna sandwich 🌿"
+    }
+  },
+  "Wednesday": {
+    "Soep": {
+      "nl": "Ajuinsoep",
+      "en": "Onion soup "
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Spaghetti Bolognaise",
+      "en": "Spaghetti Bolognese"
+    },
+    "Suggestie menu ": {
+      "nl": "Quinoa met feta, cherry tomaatjes en nuggets 🌿",
+      "en": "Quinoa with cherry tomatoes and nuggets🌿 "
+    },
+    "Snack": {
+      "nl": "Bitterballen en  frietjes",
+      "en": "Dutch beef croquettes and fries"
+    },
+    "Broodje van vandaag": {
+      "nl": "Italiaans broodje met kip, rode tapenade en parmezaanse kaas",
+      "en": "Italian sandwich with chicken, red tapenade, arugula and parmesano"
+    }
+  },
+  "Thursday": {
+    "Soep": {
+      "nl": "Kippencrèmesoep met balletjes",
+      "en": "Chicken cream soup and meatballs"
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Ribbekens, koolsla en aardappelwedges",
+      "en": "Spare ribs, coleslaw and baked potato wedges"
+    },
+    "Suggestie menu ": {
+      "nl": "Gevulde paprika met rauwkost🌿 ",
+      "en": "Stuffed bell pepper and crudités🌿 "
+    },
+    "Snack": {
+      "nl": "Mozzarella sticks en frietjes🌿 ",
+      "en": "Mozzarella sticks and fries 🌿"
+    },
+    "Broodje van vandaag": {
+      "nl": "Club kip met mayo, cocktail of currysaus",
+      "en": "Chicken sandwich with mayo, cocktail or curry sauce"
+    }
+  },
+  "Friday": {
+    "Soep": {
+      "nl": "Tomatensoep met fijne groentjes",
+      "en": "Tomato soup with fine vegetables"
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Luikse balletjes met rode kool en puree",
+      "en": "Liège-style meatballs wth red cabbage and mashed potatoes"
+    },
+    "Suggestie menu ": {
+      "nl": "Avocadoburger met zoete aardappelfrietjes 🌱",
+      "en": "Avocado burger with sweet potato chips 🌱 "
+    },
+    "Snack": {
+      "nl": "Kipnuggets en frietjes",
+      "en": "Chicken nuggets and fries"
+    },
+    "Broodje van vandaag": {
+      "nl": "Club boulet",
+      "en": "Meatball sandwich"
+    }
+  }
+}
