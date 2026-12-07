@@ -1,0 +1,132 @@
+{
+  "Monday": {
+    "Soep": {
+      "nl": "Lentesoep met balletjes",
+      "en": "Spring soup with meatballs"
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Ovenschotel met gehakt en wortelpuree wortelpuree",
+      "en": "Ovendish with minced meat and carrot mash"
+    },
+    "Suggestie menu ": {
+      "nl": "Kaasschnitzel met groentjes en rozemarijnaardappeltjes🌿 ",
+      "en": "Cheese schnitzel with vegetables and rosemary potatoes 🌿"
+    },
+    "Snack": {
+      "nl": "Viandel en frietjes",
+      "en": "Viandel and fries"
+    },
+    "Broodje van vandaag": {
+      "nl": "Zuiders broodje met proscuitto, mozarella en huisgemaakte tapenade",
+      "en": "Southern sandwich with proscuitto, mozarella and homemade tapenade"
+    }
+  },
+  "Tuesday": {
+    "Soep": {
+      "nl": "Preisoep ",
+      "en": "Leek soup"
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Vidé met rauwkost en kroketjes",
+      "en": "Vol au vent with a side salad and croquettes"
+    },
+    "Suggestie menu ": {
+      "nl": "Chili sin carne met nacho's en toppings🌿 ",
+      "en": "Chili sin carne with nachos and toppings 🌿"
+    },
+    "Snack": {
+      "nl": "Sito stick en frietjes",
+      "en": "Sito stick and fries"
+    },
+    "Broodje van de dag": {
+      "nl": "Broodje meergranen met kipreepjes en cocktailsaus",
+      "en": "Multigrain bun with chicken, vegetable mix and cocktail sauce"
+    }
+  },
+  "Wednesday": {
+    "Soep": {
+      "nl": "Tomatenbonensoep",
+      "en": "Tomato beans soup"
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Kapsalon met verschillende toppings",
+      "en": "Kapsalon with several toppings"
+    },
+    "Suggestie menu ": {
+      "nl": "Risotto met boschampignons, rucola en parmezaanse kaas 🌿",
+      "en": "Risotto with mushrooms, arugula and parmesano 🌿 "
+    },
+    "Snack": {
+      "nl": "Bitterballen en  frietjes",
+      "en": "Dutch beef croquettes and fries"
+    },
+    "Broodje van vandaag": {
+      "nl": "Broodje pulled chicken",
+      "en": "Pulled chicken sandwich"
+    }
+  },
+  "Thursday": {
+    "Soep": {
+      "nl": "Tomatensoep met balletjes",
+      "en": "Tomato soup with meatballs"
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Stoofvlees met frietjes of aardappelen en witloofsalade",
+      "en": "Beef stew with potatoes or fries and chicory salad"
+    },
+    "Suggestie menu ": {
+      "nl": "Penne pomodore en verse basilicum 🌿",
+      "en": "Penne pomodoro and fresh basil"
+    },
+    "Snack": {
+      "nl": "Kaaskroketjes en frietjes 🌿",
+      "en": "Cheese croquettes and fries🌿"
+    },
+    "Broodje van vandaag": {
+      "nl": "Meergranen broodje met mozzarella, groenten en tapenade 🌿",
+      "en": "Multi grain bun with mozzarella, crudités, lettuce and tapenade🌿 "
+    }
+  },
+  "Friday": {
+    "Soep": {
+      "nl": "Kippencrèmesoep met balletjes",
+      "en": "Chicken cream soup and meatballs"
+    },
+    "Salade ": {
+      "nl": "Salad bar",
+      "en": "Salad bar"
+    },
+    "Lunch van de dag": {
+      "nl": "Pasta scampi diabolique",
+      "en": "Pasta scampi diabolique"
+    },
+    "Suggestie menu ": {
+      "nl": "Loempia met zoetzure saus en rijst 🌱",
+      "en": "Eggroll with sweet/sour sauce and rice 🌱"
+    },
+    "Snack": {
+      "nl": "Mexicano en frietjes",
+      "en": "Mexicano and fries"
+    },
+    "Broodje van vandaag": {
+      "nl": "Broodje kebab",
+      "en": "Kebab in a bun"
+    }
+  }
+}
